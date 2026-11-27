@@ -1,2 +1,0 @@
-# CINORA-TV-SERVERS
-.
