@@ -1,12 +1,11 @@
-
 {
   "matches": [],
   "xtream": {
     "name": "Xtream 1",
     "enabled": true,
-    "url": "",
-    "username": "",
-    "password": ""
+    "url": "http://lion.merou1995.com:80",
+    "username": "xpru6035",
+    "password": "c3p56707"
   },
   "xtreams": []
 }
