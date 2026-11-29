@@ -7,5 +7,12 @@
     "username": "danielxeljebali",
     "password": "eQR4G1nciv"
   },
-  "xtreams": []
+  "xtreams": [],
+  "live_xtream": {
+    "name": "CINORA LIVE",
+    "enabled": true,
+    "url": "http://abc123.ovh:7355",
+    "username": "PR1458333670611",
+    "password": "4581834398653"
+  }
 }
