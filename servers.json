@@ -1,3 +1,4 @@
+
 {
   "matches": [],
   "xtream": {
@@ -7,7 +8,15 @@
     "username": "danielxeljebali",
     "password": "eQR4G1nciv"
   },
-          "xtreams": [],
+  "xtreams": [
+    {
+      "name": "Xtream 2",
+      "enabled": true,
+      "url": "رابط السيرفر الثاني",
+      "username": "اسم المستخدم الثاني",
+      "password": "كلمة المرور الثانية"
+    }
+  ],
   "live_xtream": {
     "name": "CINORA LIVE",
     "enabled": true,
