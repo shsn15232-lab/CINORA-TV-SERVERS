@@ -7,15 +7,6 @@
     "username": "14280112615949",
     "password": "15160433072080"
   },
-  "xtreams": [
-    {
-      "name": "Xtream 2",
-      "enabled": true,
-      "url": "",
-      "username": "",
-      "password": ""
-    }
-  ],
   "live_xtream": {
     "name": "CINORA LIVE",
     "enabled": true,
