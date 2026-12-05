@@ -1,26 +1,17 @@
 {
-  "matches": [],
-  "xtream": {
-    "name": "سيرفر 1",
-    "enabled": true,
-    "url": "http://megatv.shop:2052",
-    "username": "27910254796376",
-    "password": "27311844435189"
-  },
-  "xtreams": [
-    {
-      "name": "سيرفر 2",
-      "enabled": true,
-      "url": "http://octopustv.xyz",
-      "username": "7038648009",
-      "password": "1593050615"
-    }
-  ],
-  "live_xtream": {
-    "name": "CINORA LIVE",
-    "enabled": true,
-    "url": "http://crystalott.net:80",
-    "username": "simo-yazane",
-    "password": "TTYLUGHNHI"
-  }
+"matches": [],
+"xtream": {
+"name": "سيرفر 1",
+"enabled": true,
+"url": "http://megatv.shop:2052",
+"username": "27910254796376",
+"password": "27311844435189"
+},
+"live_xtream": {
+"name": "CINORA LIVE",
+"enabled": true,
+"url": "http://crystalott.net:80",
+"username": "simo-yazane",
+"password": "TTYLUGHNHI"
+}
 }
