@@ -1,17 +1,17 @@
 {
-"matches": [],
-"xtream": {
-"name": "سيرفر 1",
-"enabled": true,
-"url": "http://megatv.shop:2052",
-"username": "27910254796376",
-"password": "27311844435189"
-},
-"live_xtream": {
-"name": "CINORA LIVE",
-"enabled": true,
-"url": "http://crystalott.net:80",
-"username": "simo-yazane",
-"password": "TTYLUGHNHI"
-}
+  "matches": [],
+  "xtream": {
+    "name": "سيرفر 1",
+    "enabled": true,
+    "url": "http://marveliptv.life:80",
+    "username": "Boodynoon5",
+    "password": "01006858501"
+  },
+  "live_xtream": {
+    "name": "CINORA LIVE",
+    "enabled": true,
+    "url": "http://crystalott.net:80",
+    "username": "simo-yazane",
+    "password": "TTYLUGHNHI"
+  }
 }
