@@ -7,6 +7,15 @@
     "username": "Boodynoon5",
     "password": "01006858501"
   },
+  "xtreams": [
+    {
+      "name": "سيرفر 2 الاحتياطي",
+      "enabled": true,
+      "url": "http://redfoxx.me:80",
+      "username": "Hajhaj2024",
+      "password": "jcq30mm4"
+    }
+  ],
   "live_xtream": {
     "name": "CINORA LIVE",
     "enabled": true,
