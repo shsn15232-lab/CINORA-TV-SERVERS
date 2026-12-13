@@ -1,3 +1,4 @@
+
 {
   "matches": [],
   "xtream": {
@@ -14,6 +15,13 @@
       "url": "http://redfoxx.me:80",
       "username": "Hajhaj2024",
       "password": "jcq30mm4"
+    },
+    {
+      "name": "سيرفر 3",
+      "enabled": true,
+      "url": "http://mhav1.com:2095",
+      "username": "m0106716m",
+      "password": "AH2024sh"
     }
   ],
   "live_xtream": {
